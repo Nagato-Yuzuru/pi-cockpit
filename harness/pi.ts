@@ -81,7 +81,8 @@ const DEVICE_ATTRIBUTES_QUERY = '\u001B[c'
 const DEVICE_ATTRIBUTES_REPLY = '\u001B[?62;c'
 
 // pi writes to a terminal emulator, so a test reads the same rows that a
-// user sees.
+// user sees. `tui.render()` cannot replace it: in fullscreen mode the
+// transcript is not in that output.
 class VirtualTerminal implements Terminal {
   readonly columns: number
   readonly rows: number
