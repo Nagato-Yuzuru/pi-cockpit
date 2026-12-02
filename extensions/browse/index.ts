@@ -61,6 +61,10 @@ export default function browse(pi: ExtensionAPI): void {
       // An overlay, for example the search, gets its input.
       if (screen.hasOverlay()) return undefined
 
+      // The mode calls the scroll methods directly. It cannot change a key
+      // into a key of a `tui.altScreen` action: pi adds its viewport listener
+      // before the listeners of the extensions, so that listener does not get
+      // the changed input.
       const step = browseStep(key, pending, screen.terminal.rows)
       pending = step.pending
       switch (step.action.type) {
