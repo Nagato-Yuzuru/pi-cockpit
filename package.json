@@ -28,7 +28,7 @@
   "devDependencies": {
     "@earendil-works/pi-coding-agent": "1.6.0",
     "@earendil-works/pi-tui": "1.6.0",
-    "@types/node": "26.6.7",
+    "@types/node": "26.6.10",
     "@xterm/headless": "6.0.0",
     "vite-plus": "1.8.0"
   }
