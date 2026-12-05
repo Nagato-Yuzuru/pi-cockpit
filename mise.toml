@@ -3,7 +3,7 @@ node = "26.13.1"
 pnpm = "12.24.0"
 prek = "0.5.12"
 git-cliff = "2.14.2"
-jactionlint = { version = "v2.6.0", workflow = "release.yaml" }
+jactionlint = { version = "v2.7.0", workflow = "release.yaml" }
 
 [settings]
 lockfile = true
