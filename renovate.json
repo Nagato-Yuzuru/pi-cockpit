@@ -3,6 +3,7 @@
   "extends": ["config:recommended", ":semanticCommits", "helpers:pinGitHubActionDigests"],
   "minimumReleaseAge": "7 days",
   "internalChecksFilter": "strict",
+  "schedule": ["* 0-7 * * 1"],
   "lockFileMaintenance": {
     "enabled": true
   },
