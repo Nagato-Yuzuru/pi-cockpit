@@ -30,6 +30,6 @@
     "@earendil-works/pi-tui": "1.10.0",
     "@types/node": "26.6.12",
     "@xterm/headless": "6.0.0",
-    "vite-plus": "1.10.0"
+    "vite-plus": "1.11.0"
   }
 }
