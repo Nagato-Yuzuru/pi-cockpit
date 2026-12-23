@@ -3,7 +3,7 @@ node = "26.15.0"
 pnpm = "12.29.0"
 prek = "0.6.1"
 git-cliff = "2.14.2"
-arbitre = { version = "v3.0.0", workflow = "release.yaml" }
+arbitre = "3.0.0"
 
 [settings]
 lockfile = true

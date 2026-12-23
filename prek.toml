@@ -52,10 +52,10 @@ pass_filenames = false
 types_or = ["ts", "tsx", "javascript", "json", "markdown", "yaml", "toml"]
 
 [[repos.hooks]]
-id = "jactionlint"
-name = "jactionlint"
+id = "arbitre"
+name = "arbitre"
 language = "system"
-entry = "jactionlint"
+entry = "arbitre"
 files = '^\.github/workflows/.*\.ya?ml$'
 
 [[repos.hooks]]

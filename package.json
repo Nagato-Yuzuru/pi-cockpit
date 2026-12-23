@@ -16,7 +16,7 @@
   "scripts": {
     "dev": "pi -e .",
     "fixture": "node scripts/fixture.ts",
-    "check": "vp check && jactionlint",
+    "check": "vp check && arbitre",
     "fix": "vp check --fix",
     "test": "vp test run --passWithNoTests",
     "verify": "pnpm check && pnpm test"
